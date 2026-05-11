@@ -3,11 +3,10 @@
 A ComfyUI custom node that converts HMR2 `keypoints_3d` output into Pose JSON format compatible with VNCCS PoseStudio.
 
 > [!WARNING]
-> This node requires **Slimy_HMR2_keyPoint3D** to be used together.
+> This node requires **Slimy_HMR2_keyPoint3D** to be used together.(https://github.com/Slimy-Comfy/Slimy_HMR2_keyPoint3D)
 > On the first run of that node, approximately 2.5 GB of model data will be automatically downloaded, which may take a significant amount of time.
+> Also, you will need to download the model data from a specific site. Please read the instructions about its repositry  carefully.
 > After that, inference runs in approximately 6 seconds.
-
-Also, you will need to download the model data from a specific site. Please read the instructions below carefully.
 
 ---
 
