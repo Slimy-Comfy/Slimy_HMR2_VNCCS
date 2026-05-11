@@ -1,6 +1,7 @@
 # Slimy_HMR2_VNCCS
 
 A ComfyUI custom node that converts HMR2 `keypoints_3d` output into Pose JSON format compatible with VNCCS PoseStudio.
+Detects people in a photo, extracts pose keypoints, and uses HMR2 to infer 3D depth for each joint — automatically generating pose data ready to use in VNCCS PoseStudio.
 
 > [!WARNING]
 > This node requires **Slimy_HMR2_keyPoint3D** to be used together.(https://github.com/Slimy-Comfy/Slimy_HMR2_keyPoint3D)
